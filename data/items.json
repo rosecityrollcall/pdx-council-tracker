@@ -1,10 +1,239 @@
 [
  {
+  "id": "2026-438",
+  "type": "ordinance",
+  "title": "*Declare a 120-day moratorium on the development of commercial uncrewed aircraft support facilities",
+  "sponsors": [
+   "Councilor Sameer Kanal"
+  ],
+  "url": "https://www.portland.gov/council/documents/ordinance/droneban",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-12-10",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": [
+       "avalos",
+       "smith"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-442",
+  "type": "ordinance",
+  "title": "*Ratify a collective bargaining agreement with the Portland Fire Fighters’ Association – Community Health relating to the terms and conditions of employment of represented employees in the bargaining unit for 2026-2029",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/pffa-community-health-cba-ratification",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-12-10",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": [
+       "avalos"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-435",
+  "type": "ordinance",
+  "title": "Pay settlement of Gonzalez, Rene, et al. v. City of Portland, et al. in the sum of $109,000 involving claim against the City of Portland",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/rene-gonzalez-lawsuit-settlement",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-12-10",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action December 3, 2026 Regular agenda City Council Passed to second reading as amended Motion to amend the Ordinance to remove the emergency clause",
+      "kind": "amendment",
+      "result": "failed",
+      "moved_by": "dunphy",
+      "seconded_by": "green",
+      "ayes": [],
+      "nays": [
+       "clark"
+      ],
+      "absent": [
+       "avalos"
+      ]
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "clark",
+       "dunphy",
+       "kanal",
+       "koyama-lane",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [
+       "green",
+       "morillo"
+      ],
+      "absent": [
+       "avalos"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-372",
+  "type": "ordinance",
+  "title": "Amend Council Organization and Procedure Code (amend Code Chapter 3.02)",
+  "sponsors": [
+   "Council President Jamie Dunphy"
+  ],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192264",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-12-09",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney"
+      ],
+      "nays": [
+       "ryan",
+       "smith",
+       "zimmerman"
+      ],
+      "absent": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-413",
+  "type": "report",
+  "title": "Appoint Joshua Landry and Scott Jones to the River Community Advisory Committee for first 3-year terms to expire December 1, 2029",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/report/accepted/2026-413",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-12-09",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action November 18, 2026 Regular agenda Finance and Governance Committee of the Whole Referred to City Council Motion to refer the Report, Document Number 2026-413, to City Council with the recommendation it be accepted",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "ryan",
+      "seconded_by": "pirtle-guiney",
+      "ayes": [],
+      "nays": [],
+      "absent": [
+       "green",
+       "zimmerman",
+       "smith",
+       "morillo",
+       "novick"
+      ]
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": []
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-398",
   "type": "report",
   "title": "Appoint Charles Freeborn to the Noise Review Board for a term to expire December 1, 2029",
   "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/report/noise-review-board-appointment",
+  "url": "https://www.portland.gov/council/documents/report/accepted/2026-398",
   "summary": "",
   "status": "passed",
   "actions": [
@@ -57,7 +286,7 @@
   "type": "ordinance",
   "title": "*Pay Workers’ Compensation Claims of Larry B. Newman in the sum of $75,000 involving Portland Water Bureau",
   "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/pay-workers-compensation-claims-larry-b-newman",
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192263",
   "summary": "",
   "status": "passed",
   "actions": [
@@ -96,7 +325,7 @@
   "type": "ordinance",
   "title": "*Pay settlement of Sarah Hall employment discrimination lawsuit in the sum of $485,000 involving Portland Fire & Rescue",
   "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/pay-settlement-sarah-halls-employment-discrimination-lawsuit",
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192265",
   "summary": "",
   "status": "passed",
   "actions": [
@@ -1577,155 +1806,6 @@
   ]
  },
  {
-  "id": "2026-363",
-  "type": "report",
-  "title": "Appoint members to the Oregon Arena Joint Authority",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/report/accepted/2026-363",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-10-22",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action October 14, 2026 Regular agenda City Council Continued Continued to October 21, 2026 at 6:00 pm October 21, 2026 Regular agenda City Council Confirmed Motion to accept the report",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "dunphy",
-      "seconded_by": "clark",
-      "ayes": [],
-      "nays": [],
-      "absent": []
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "smith",
-       "zimmerman"
-      ],
-      "nays": [],
-      "absent": []
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-333",
-  "type": "ordinance",
-  "title": "Approve the findings to authorize exemption to the competitive bidding requirements and authorize competitive solicitation for the use of the alternative contracting method of a Construction Manager/General Contractor for the Montgomery Park Streetcar Extension Project",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/passed/192243",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-10-22",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action September 22, 2026 Regular agenda Public Works Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-333, to City Council with the recommendation it be passed",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "smith",
-      "seconded_by": "koyama-lane",
-      "ayes": [],
-      "nays": [],
-      "absent": [
-       "green"
-      ]
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "smith",
-       "zimmerman"
-      ],
-      "nays": [],
-      "absent": []
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-345",
-  "type": "ordinance",
-  "title": "Amend the Portland Zoning Code to bring it into compliance with Oregon State legislative bills passed in 2025 and 2026 (amend Title 33)",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/passed/192241",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-10-22",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action October 6, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-345, to City Council with the recommendation it be passed",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "green",
-      "seconded_by": "pirtle-guiney",
-      "ayes": [],
-      "nays": [],
-      "absent": [
-       "novick"
-      ]
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "smith",
-       "zimmerman"
-      ],
-      "nays": [
-       "ryan"
-      ],
-      "absent": []
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "2026-362",
   "type": "ordinance",
   "title": "Authorize Intergovernmental Agreement between the City, State of Oregon, and Multnomah County to establish the Oregon Arena Joint Authority",
@@ -1735,7 +1815,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-10-21",
+    "date": "2026-10-22",
     "disposition": "",
     "votes": [
      {
@@ -1794,7 +1874,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-10-21",
+    "date": "2026-10-22",
     "disposition": "",
     "votes": [
      {
@@ -1816,6 +1896,155 @@
        "zimmerman"
       ],
       "nays": [],
+      "absent": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-363",
+  "type": "report",
+  "title": "Appoint members to the Oregon Arena Joint Authority",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/report/accepted/2026-363",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-10-21",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action October 14, 2026 Regular agenda City Council Continued Continued to October 21, 2026 at 6:00 pm October 21, 2026 Regular agenda City Council Confirmed Motion to accept the report",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "dunphy",
+      "seconded_by": "clark",
+      "ayes": [],
+      "nays": [],
+      "absent": []
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-333",
+  "type": "ordinance",
+  "title": "Approve the findings to authorize exemption to the competitive bidding requirements and authorize competitive solicitation for the use of the alternative contracting method of a Construction Manager/General Contractor for the Montgomery Park Streetcar Extension Project",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192243",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-10-21",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action September 22, 2026 Regular agenda Public Works Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-333, to City Council with the recommendation it be passed",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "smith",
+      "seconded_by": "koyama-lane",
+      "ayes": [],
+      "nays": [],
+      "absent": [
+       "green"
+      ]
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-345",
+  "type": "ordinance",
+  "title": "Amend the Portland Zoning Code to bring it into compliance with Oregon State legislative bills passed in 2025 and 2026 (amend Title 33)",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192241",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-10-21",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action October 6, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-345, to City Council with the recommendation it be passed",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "green",
+      "seconded_by": "pirtle-guiney",
+      "ayes": [],
+      "nays": [],
+      "absent": [
+       "novick"
+      ]
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [
+       "ryan"
+      ],
       "absent": []
      }
     ]
@@ -2617,245 +2846,6 @@
   ]
  },
  {
-  "id": "2026-256",
-  "type": "ordinance",
-  "title": "Initiate foreclosure action on 2734-2738 NE Alberta St for the collection of delinquent City Liens placed against the property",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/passed/192226",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-09-17",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action July 21, 2026 Regular agenda Housing and Permitting Committee Continued Continued to August 4, 2026. August 4, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-256, to City Council with the recomme",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "green",
-      "seconded_by": "novick",
-      "ayes": [],
-      "nays": [],
-      "absent": []
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "zimmerman"
-      ],
-      "nays": [],
-      "absent": [
-       "smith"
-      ]
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-253",
-  "type": "ordinance",
-  "title": "Initiate foreclosure action on 7101–7103 SE Division St for the collection of delinquent City Liens placed against the property",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/passed/192224",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-09-17",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action July 21, 2026 Regular agenda Housing and Permitting Committee Continued Continued to August 4, 2026. August 4, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-253, to City Council with the recomme",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "green",
-      "seconded_by": "novick",
-      "ayes": [],
-      "nays": [],
-      "absent": []
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "zimmerman"
-      ],
-      "nays": [],
-      "absent": [
-       "smith"
-      ]
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-248",
-  "type": "ordinance",
-  "title": "Initiate foreclosure action on 7545 WI/NE Sandy Blvd for the collection of delinquent City Liens placed against the property",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/passed/192222",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-09-17",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action July 21, 2026 Regular agenda Housing and Permitting Committee Continued Continued to August 4, 2026. August 4, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-248, to City Council with the recomme",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "green",
-      "seconded_by": "novick",
-      "ayes": [],
-      "nays": [],
-      "absent": []
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "zimmerman"
-      ],
-      "nays": [],
-      "absent": [
-       "smith"
-      ]
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-306",
-  "type": "ordinance",
-  "title": "Create new non-represented classification of Council Public Information Officer and establish a compensation range for this classification",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/ordinance/passed/192220",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-09-17",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "zimmerman"
-      ],
-      "nays": [],
-      "absent": [
-       "smith"
-      ]
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "2026-310",
-  "type": "report",
-  "title": "Appoint Omar K. Salomon to the Steering and Oversight Committee for the Homelessness Response System for a one-year term to expire September 30, 2027",
-  "sponsors": [],
-  "url": "https://www.portland.gov/council/documents/report/accepted/2026-310",
-  "summary": "",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2026-09-17",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action September 10, 2026 Regular agenda Finance and Governance Committee of the Whole Referred to City Council Motion to refer the Report, Document Number 2026-310, to City Council with the recommendation it be accepted",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "zimmerman",
-      "seconded_by": "pirtle-guiney",
-      "ayes": [],
-      "nays": [],
-      "absent": [
-       "clark",
-       "dunphy",
-       "smith"
-      ]
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "zimmerman"
-      ],
-      "nays": [],
-      "absent": [
-       "smith"
-      ]
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "2026-260",
   "type": "ordinance",
   "title": "Initiate foreclosure action on 5706 SE Lambert St for the collection of delinquent City Liens placed against the property",
@@ -2865,7 +2855,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-09-16",
+    "date": "2026-09-17",
     "disposition": "",
     "votes": [
      {
@@ -2914,7 +2904,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-09-16",
+    "date": "2026-09-17",
     "disposition": "",
     "votes": [
      {
@@ -2963,7 +2953,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-09-16",
+    "date": "2026-09-17",
     "disposition": "",
     "votes": [
      {
@@ -3012,9 +3002,248 @@
   "status": "passed",
   "actions": [
    {
+    "date": "2026-09-17",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": [
+       "smith"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-256",
+  "type": "ordinance",
+  "title": "Initiate foreclosure action on 2734-2738 NE Alberta St for the collection of delinquent City Liens placed against the property",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192226",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
     "date": "2026-09-16",
     "disposition": "",
     "votes": [
+     {
+      "motion": "Agenda Council action July 21, 2026 Regular agenda Housing and Permitting Committee Continued Continued to August 4, 2026. August 4, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-256, to City Council with the recomme",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "green",
+      "seconded_by": "novick",
+      "ayes": [],
+      "nays": [],
+      "absent": []
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": [
+       "smith"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-253",
+  "type": "ordinance",
+  "title": "Initiate foreclosure action on 7101–7103 SE Division St for the collection of delinquent City Liens placed against the property",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192224",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-09-16",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action July 21, 2026 Regular agenda Housing and Permitting Committee Continued Continued to August 4, 2026. August 4, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-253, to City Council with the recomme",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "green",
+      "seconded_by": "novick",
+      "ayes": [],
+      "nays": [],
+      "absent": []
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": [
+       "smith"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-248",
+  "type": "ordinance",
+  "title": "Initiate foreclosure action on 7545 WI/NE Sandy Blvd for the collection of delinquent City Liens placed against the property",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192222",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-09-16",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action July 21, 2026 Regular agenda Housing and Permitting Committee Continued Continued to August 4, 2026. August 4, 2026 Regular agenda Housing and Permitting Committee Referred to City Council Motion to refer the Ordinance, Document Number 2026-248, to City Council with the recomme",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "green",
+      "seconded_by": "novick",
+      "ayes": [],
+      "nays": [],
+      "absent": []
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": [
+       "smith"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-306",
+  "type": "ordinance",
+  "title": "Create new non-represented classification of Council Public Information Officer and establish a compensation range for this classification",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192220",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-09-16",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "zimmerman"
+      ],
+      "nays": [],
+      "absent": [
+       "smith"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2026-310",
+  "type": "report",
+  "title": "Appoint Omar K. Salomon to the Steering and Oversight Committee for the Homelessness Response System for a one-year term to expire September 30, 2027",
+  "sponsors": [],
+  "url": "https://www.portland.gov/council/documents/report/accepted/2026-310",
+  "summary": "",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2026-09-16",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action September 10, 2026 Regular agenda Finance and Governance Committee of the Whole Referred to City Council Motion to refer the Report, Document Number 2026-310, to City Council with the recommendation it be accepted",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "zimmerman",
+      "seconded_by": "pirtle-guiney",
+      "ayes": [],
+      "nays": [],
+      "absent": [
+       "clark",
+       "dunphy",
+       "smith"
+      ]
+     },
      {
       "motion": "Final vote",
       "kind": "passage",
@@ -5083,7 +5312,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-06-17",
+    "date": "2026-06-18",
     "disposition": "",
     "votes": [
      {
@@ -5131,7 +5360,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-06-17",
+    "date": "2026-06-18",
     "disposition": "",
     "votes": [
      {
@@ -5170,7 +5399,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-06-17",
+    "date": "2026-06-18",
     "disposition": "",
     "votes": [
      {
@@ -10912,7 +11141,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2026-01-21",
+    "date": "2026-01-22",
     "disposition": "",
     "votes": [
      {
@@ -11772,7 +12001,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-12-17",
+    "date": "2025-12-18",
     "disposition": "",
     "votes": [
      {
@@ -13654,7 +13883,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-10-15",
+    "date": "2025-10-16",
     "disposition": "",
     "votes": [
      {
@@ -16391,7 +16620,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-07-16",
+    "date": "2025-07-17",
     "disposition": "",
     "votes": [
      {
@@ -16430,7 +16659,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-07-16",
+    "date": "2025-07-17",
     "disposition": "",
     "votes": [
      {
@@ -16479,7 +16708,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-07-16",
+    "date": "2025-07-17",
     "disposition": "",
     "votes": [
      {
@@ -17078,58 +17307,6 @@
   ]
  },
  {
-  "id": "2025-246",
-  "type": "report",
-  "title": "Appointment of members to Community Board for Police Accountability",
-  "sponsors": [
-   "Mayor Keith Wilson"
-  ],
-  "url": "https://www.portland.gov/council/documents/report/accepted/2025-246",
-  "summary": "Accepts the Mayor's appointments of members to the Community Board for Police Accountability, the police oversight body established by voter-approved Ballot Measure 26-217.",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2025-06-19",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action June 18, 2025 Regular agenda City Council Confirmed Motion to accept the report",
-      "kind": "procedural",
-      "result": "failed",
-      "moved_by": "kanal",
-      "seconded_by": "avalos",
-      "ayes": [],
-      "nays": [],
-      "absent": []
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "avalos",
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "smith",
-       "zimmerman"
-      ],
-      "nays": [
-       "ryan"
-      ],
-      "absent": []
-     }
-    ]
-   }
-  ],
-  "short_title": "Police accountability board appointments"
- },
- {
   "id": "2025-211",
   "type": "ordinance",
   "title": "*Amend Building Regulations Code to adopt State of Oregon 2025 Edition of Oregon Energy Efficiency Specialty Code (amend Code Section 24.10.040)",
@@ -17139,7 +17316,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-06-18",
+    "date": "2025-06-19",
     "disposition": "",
     "votes": [
      {
@@ -17187,7 +17364,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-06-18",
+    "date": "2025-06-19",
     "disposition": "",
     "votes": [
      {
@@ -17225,7 +17402,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-06-18",
+    "date": "2025-06-19",
     "disposition": "",
     "votes": [
      {
@@ -17273,7 +17450,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-06-18",
+    "date": "2025-06-19",
     "disposition": "",
     "votes": [
      {
@@ -17311,7 +17488,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-06-18",
+    "date": "2025-06-19",
     "disposition": "",
     "votes": [
      {
@@ -17368,7 +17545,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-06-18",
+    "date": "2025-06-19",
     "disposition": "",
     "votes": [
      {
@@ -17396,6 +17573,58 @@
     ]
    }
   ]
+ },
+ {
+  "id": "2025-246",
+  "type": "report",
+  "title": "Appointment of members to Community Board for Police Accountability",
+  "sponsors": [
+   "Mayor Keith Wilson"
+  ],
+  "url": "https://www.portland.gov/council/documents/report/accepted/2025-246",
+  "summary": "Accepts the Mayor's appointments of members to the Community Board for Police Accountability, the police oversight body established by voter-approved Ballot Measure 26-217.",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2025-06-18",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action June 18, 2025 Regular agenda City Council Confirmed Motion to accept the report",
+      "kind": "procedural",
+      "result": "failed",
+      "moved_by": "kanal",
+      "seconded_by": "avalos",
+      "ayes": [],
+      "nays": [],
+      "absent": []
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "avalos",
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [
+       "ryan"
+      ],
+      "absent": []
+     }
+    ]
+   }
+  ],
+  "short_title": "Police accountability board appointments"
  },
  {
   "id": "2025-223",
@@ -19338,58 +19567,6 @@
   ]
  },
  {
-  "id": "2025-159",
-  "type": "ordinance",
-  "title": "*Amend the City Employee Benefits Program for the plan offerings for FY 2025-26",
-  "sponsors": [
-   "Mayor Keith Wilson"
-  ],
-  "url": "https://www.portland.gov/council/documents/ordinance/passed/192048",
-  "summary": "Amends the City Employee Benefits Program plan offerings for FY 2025-26 in response to a projected 13.4 percent health insurance cost increase; as amended, plan design changes reduce the renewal rate to 10 percent.",
-  "status": "passed",
-  "actions": [
-   {
-    "date": "2025-04-17",
-    "disposition": "",
-    "votes": [
-     {
-      "motion": "Agenda Council action April 16, 2025 Regular agenda City Council Passed as amended Motion to amend the ordinance to reflect recommended plan design changes to reduce the renewal rate to 10%",
-      "kind": "amendment",
-      "result": "failed",
-      "moved_by": "smith",
-      "seconded_by": "ryan",
-      "ayes": [],
-      "nays": [],
-      "absent": []
-     },
-     {
-      "motion": "Final vote",
-      "kind": "passage",
-      "result": "passed",
-      "ayes": [
-       "clark",
-       "dunphy",
-       "green",
-       "kanal",
-       "koyama-lane",
-       "morillo",
-       "novick",
-       "pirtle-guiney",
-       "ryan",
-       "smith",
-       "zimmerman"
-      ],
-      "nays": [
-       "avalos"
-      ],
-      "absent": []
-     }
-    ]
-   }
-  ],
-  "short_title": "City employee benefits program FY 2025-26"
- },
- {
   "id": "2025-138",
   "type": "report",
   "title": "Confirm appointment and reappointment of members to the Portland Elections Commission for terms to end April 30, 2029",
@@ -19399,7 +19576,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-04-16",
+    "date": "2025-04-17",
     "disposition": "",
     "votes": [
      {
@@ -19450,7 +19627,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-04-16",
+    "date": "2025-04-17",
     "disposition": "",
     "votes": [
      {
@@ -19487,6 +19664,58 @@
     ]
    }
   ]
+ },
+ {
+  "id": "2025-159",
+  "type": "ordinance",
+  "title": "*Amend the City Employee Benefits Program for the plan offerings for FY 2025-26",
+  "sponsors": [
+   "Mayor Keith Wilson"
+  ],
+  "url": "https://www.portland.gov/council/documents/ordinance/passed/192048",
+  "summary": "Amends the City Employee Benefits Program plan offerings for FY 2025-26 in response to a projected 13.4 percent health insurance cost increase; as amended, plan design changes reduce the renewal rate to 10 percent.",
+  "status": "passed",
+  "actions": [
+   {
+    "date": "2025-04-16",
+    "disposition": "",
+    "votes": [
+     {
+      "motion": "Agenda Council action April 16, 2025 Regular agenda City Council Passed as amended Motion to amend the ordinance to reflect recommended plan design changes to reduce the renewal rate to 10%",
+      "kind": "amendment",
+      "result": "failed",
+      "moved_by": "smith",
+      "seconded_by": "ryan",
+      "ayes": [],
+      "nays": [],
+      "absent": []
+     },
+     {
+      "motion": "Final vote",
+      "kind": "passage",
+      "result": "passed",
+      "ayes": [
+       "clark",
+       "dunphy",
+       "green",
+       "kanal",
+       "koyama-lane",
+       "morillo",
+       "novick",
+       "pirtle-guiney",
+       "ryan",
+       "smith",
+       "zimmerman"
+      ],
+      "nays": [
+       "avalos"
+      ],
+      "absent": []
+     }
+    ]
+   }
+  ],
+  "short_title": "City employee benefits program FY 2025-26"
  },
  {
   "id": "2025-120",
@@ -20404,7 +20633,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-03-19",
+    "date": "2025-03-20",
     "disposition": "",
     "votes": [
      {
@@ -20442,7 +20671,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-03-19",
+    "date": "2025-03-20",
     "disposition": "",
     "votes": [
      {
@@ -20482,7 +20711,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-03-19",
+    "date": "2025-03-20",
     "disposition": "",
     "votes": [
      {
@@ -20530,7 +20759,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-03-19",
+    "date": "2025-03-20",
     "disposition": "",
     "votes": [
      {
@@ -21167,7 +21396,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-02-19",
+    "date": "2025-02-20",
     "disposition": "",
     "votes": [
      {
@@ -21215,7 +21444,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-02-19",
+    "date": "2025-02-20",
     "disposition": "",
     "votes": [
      {
@@ -21669,7 +21898,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-01-15",
+    "date": "2025-01-16",
     "disposition": "",
     "votes": [
      {
@@ -21709,7 +21938,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-01-15",
+    "date": "2025-01-16",
     "disposition": "",
     "votes": [
      {
@@ -21747,7 +21976,7 @@
   "status": "passed",
   "actions": [
    {
-    "date": "2025-01-15",
+    "date": "2025-01-16",
     "disposition": "",
     "votes": [
      {
